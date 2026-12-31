@@ -1,5 +1,5 @@
 
-# 🐍 Django Snake Game
+#  Django Snake Game
 
 A simple Snake Game built using Django, Python, HTML, CSS and JavaScript and deployed on AWS EC2 Ubuntu Server.
 
